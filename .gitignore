@@ -40,3 +40,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 .data
+
+# raw client originals (large, WhatsApp-named)
+/client_images

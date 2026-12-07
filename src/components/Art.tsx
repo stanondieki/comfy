@@ -64,6 +64,14 @@ export function ProductArt({ type, color = "White" }: { type: ArtType; color?: s
       <rect x="110" y="205" width="180" height="14" rx="7" fill={GOLD} fillOpacity=".8" />
       <path d="M150 230 H190 M150 245 H190" stroke={dd} strokeOpacity=".2" />
     </g>),
+    blanket: (<g>
+      {[0, 1, 2].map((i) => <g key={i}>
+        <rect x={60 + i * 6} y={250 - i * 52} width="280" height="56" rx="12" fill={i % 2 ? d : c} stroke={dd} strokeOpacity=".25" />
+        <path d={`M${74 + i * 6} ${262 - i * 52} H${326 + i * 6}`} stroke={GOLD} strokeOpacity=".55" strokeWidth="1.5" strokeDasharray="6 5" />
+      </g>)}
+      <rect x="76" y="108" width="280" height="56" rx="12" fill={c} stroke={dd} strokeOpacity=".25" />
+      <path d="M90 120 H342" stroke={GOLD} strokeOpacity=".7" strokeWidth="2" />
+    </g>),
     slippers: (<g>
       {[0, 1].map((i) => <g key={i} transform={`translate(${i * 95} ${i * 14})`}>
         <path d="M80 130 Q80 110 105 110 Q130 110 130 130 L135 250 Q135 285 105 285 Q75 285 75 250Z" fill={`url(#${id}g)`} stroke={dd} strokeOpacity=".35" />

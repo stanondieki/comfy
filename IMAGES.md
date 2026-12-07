@@ -1,7 +1,6 @@
 # Images
 
-All demo photos are **CC0 / public domain** (no attribution required), sourced from open stock libraries; sources are listed in `IMAGE-CREDITS.json`.
-They are placeholders for the client demo – replace any of them by dropping a file with the **same name** into `public/images/` (jpg, jpeg, png, webp). No code changes needed.
+Site photography is the **client-supplied** set (plain white hotel, bath-linen and hospital photos), resized for web. Replace any image by dropping a file with the **same name** into `public/images/` (jpg, jpeg, png, webp) – no code changes needed.
 
 | File | Where it shows |
 |---|---|
@@ -14,3 +13,9 @@ They are placeholders for the client demo – replace any of them by dropping a 
 | about-story | About page |
 | gallery-1 … 6, project-1 … 3 | Gallery page and sample projects |
 | products/<product-slug> | Product photo, e.g. `products/classic-bath-towel.jpg` (or upload in Admin) |
+
+## Hospital package slots (add client photos with these names)
+| File | Shows |
+|---|---|
+| hospital-hero | Large photo beside the "Hospital bedding & linen package" heading (hospital bed) |
+| hospital-sheets / -pillows / -blankets / -towels / -protectors | The five package tiles |

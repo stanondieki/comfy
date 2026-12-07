@@ -4,7 +4,7 @@ import { useSearchParams } from "next/navigation";
 import { waLink } from "@/lib/config";
 
 const TYPES = ["Hotel", "Resort / Lodge", "Guest house", "Furnished apartments", "Airbnb / short-let", "Hospital / clinic", "School / institution", "Other"];
-const PRODUCTS = ["Hotel duvets", "Bedsheets (flat/fitted)", "Pillowcases", "Bath towels", "Bath sheets", "Hand & face towels", "Bathrobes", "Slippers", "Soaps", "Shower caps", "Body lotions", "Mattress protectors"];
+const PRODUCTS = ["Hotel duvets", "Bedsheets (flat/fitted)", "Pillowcases", "Bath towels", "Bath sheets", "Hand & face towels", "Bathrobes", "Slippers", "Soaps", "Shower caps", "Body lotions", "Mattress protectors", "Hospital bedding package", "Blankets"];
 const BEDS = ["Single (3×6)", "Three-quarter (4×6)", "Queen (5×6)", "King (6×6)"];
 
 export function QuoteForm() {

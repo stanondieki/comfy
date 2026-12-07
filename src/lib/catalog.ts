@@ -1,7 +1,7 @@
 export type CatId = "bedding" | "bath" | "hospitality" | "amenities";
 export type ArtType =
   | "duvet" | "cover" | "sheet" | "pillow" | "protector" | "towel"
-  | "robe" | "slippers" | "soap" | "cap" | "lotion" | "amenity";
+  | "robe" | "blanket" | "slippers" | "soap" | "cap" | "lotion" | "amenity";
 
 export interface Product {
   id: string;
@@ -80,6 +80,20 @@ export const SEED: Omit<Product, "slug">[] = [
     desc: "Travel-size nourishing body lotion for guest rooms.", specs: ["30 ml", "Carton quantities"] },
   { id: "p21", name: "Guest Amenity Set", cat: "amenities", art: "amenity", featured: true, colors: ["White"], price: 450, stock: 300,
     desc: "A complete guest-room set – soap, lotion and shower cap – presented together.", specs: ["Soap · lotion · cap", "Minimum 24 sets for hospitality pricing"] },
+  /* ---- Hospital bedding & linen package (spec per client brief; quantities/pricing on request) ---- */
+  { id: "h0", name: "Hospital Bedding & Linen Package", cat: "hospitality", art: "sheet", por: true, featured: true, colors: ["White"], stock: 500,
+    desc: "A complete, plain-white linen package for hospitals, clinics and care facilities – bed sheets, pillowcases and pillows, blankets, towels and mattress protectors – supplied in the quantities your wards need.",
+    specs: ["Bed sheets (flat & fitted)", "Pillowcases & pillows", "Blankets", "Bath, hand & face towels", "Fluid-resistant mattress protectors", "Quotation by number of beds"] },
+  { id: "h1", name: "Hospital Bed Sheets", cat: "hospitality", art: "sheet", por: true, sizes: [{ l: "Single (3 × 6 ft)", p: 0 }, { l: "Three-quarter (4 × 6 ft)", p: 0 }, { l: "Double (5 × 6 ft)", p: 0 }], colors: ["White"], stock: 500,
+    desc: "Plain white flat and fitted sheets, usually without decorative patterns, made for frequent hospital laundering.", specs: ["Flat & fitted", "Plain white", "Washable & durable"] },
+  { id: "h2", name: "Hospital Pillowcases & Pillows", cat: "hospitality", art: "pillow", por: true, colors: ["White"], stock: 500,
+    desc: "Plain white, washable and durable pillowcases and pillows.", specs: ["Plain white", "Washable", "Durable"] },
+  { id: "h3", name: "Hospital Blankets", cat: "hospitality", art: "blanket", por: true, colors: ["White"], stock: 500,
+    desc: "Lightweight, warm, washable blankets for wards and clinics.", specs: ["Lightweight & warm", "Machine washable"] },
+  { id: "h4", name: "Hospital Towels", cat: "hospitality", art: "towel", por: true, sizes: [{ l: "Bath towel", p: 0 }, { l: "Hand towel", p: 0 }, { l: "Face towel", p: 0 }], colors: ["White"], stock: 500,
+    desc: "White bath towels, hand towels and face towels for patient care.", specs: ["Plain white", "Bath, hand & face sizes"] },
+  { id: "h5", name: "Hospital Mattress Protectors", cat: "hospitality", art: "protector", por: true, colors: ["White"], stock: 500,
+    desc: "Waterproof or fluid-resistant protectors for appropriate clinical use.", specs: ["Waterproof / fluid-resistant", "Wipe-clean or washable"] },
 ];
 
 export const slugify = (s: string) =>

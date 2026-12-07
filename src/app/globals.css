@@ -330,3 +330,47 @@ h1{letter-spacing:-.04em}.hero h1 em{font-weight:500}
 .hero-art .photo,.seg .photo{position:absolute;inset:0}
 .seg .photo{transition:transform 1.2s}.seg:hover .photo{transform:scale(1.05)}
 .masonry .photo{height:100%}
+
+/* ===== Client round 1: plain photos + consistent burgundy & gold ===== */
+/* Headings are burgundy everywhere (white on dark burgundy sections); gold is only used for thin accents. */
+h1,h2,h3,h4{color:var(--burg)}
+.band h1,.band h2,.band h3,.band h4,.cta-band h1,.cta-band h2,.seg-body h3,.modal h3{color:#fff}
+.modal h3{color:var(--burg)}
+.card h4,.cat h4,.aud h4,.val h4,.step h4,.proj h3,.faq summary{color:var(--burg)}
+.eyebrow{color:var(--gold)}
+.link{border-bottom-color:var(--gold)}
+.sec.alt{background:var(--ivory-2)}
+
+/* hero: crisp photo on the right – no fade, no overlay */
+.hero-art{left:50%;-webkit-mask-image:none;mask-image:none}
+.hero::after{display:none}
+.hero{background:var(--ivory)}
+@media(max-width:900px){.hero-art{position:relative;left:0;height:300px;inset:auto;opacity:1}.hero{display:flex;flex-direction:column-reverse}.hero-copy{padding-block:36px}}
+
+/* segment cards: plain photo on top, burgundy text panel below (no overlay on the photo) */
+.seg{display:flex;flex-direction:column;align-items:stretch;min-height:0;background:var(--burg-d);overflow:hidden}
+.seg::after{display:none}
+.seg .photo,.seg svg{position:static;width:100%;height:340px;object-fit:cover}
+.seg-body{padding:34px 38px 40px;background:var(--burg-d)}
+.seg p{color:#eadcd0}
+.seg .eyebrow{color:var(--gold-l)}
+
+/* gallery captions sit under the photo instead of on top of it */
+.masonry figure{background:#fff}
+.masonry figcaption{position:static;background:none;color:var(--burg);padding:14px 18px;font-family:var(--sans);font-size:.95rem;font-weight:500;border-top:2px solid var(--gold)}
+.masonry .photo,.masonry svg{height:auto;aspect-ratio:4/3;object-fit:cover}
+.masonry figure[style]{aspect-ratio:auto!important}
+
+/* hospital package */
+.pkg{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+@media(max-width:1100px){.pkg{grid-template-columns:repeat(3,1fr)}}@media(max-width:640px){.pkg{grid-template-columns:1fr 1fr}}
+.pkg-item{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:grid;align-content:start}
+.pkg-item .img{aspect-ratio:1;background:var(--ivory-2)}.pkg-item .img svg,.pkg-item .img .photo{width:100%;height:100%;object-fit:cover}
+.pkg-item div.b{padding:18px 18px 22px;display:grid;gap:6px;border-top:2px solid var(--gold)}
+.pkg-item h4{font-size:1.1rem}.pkg-item p{font-size:.86rem;color:var(--muted)}
+table.spec{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);font-size:.92rem}
+table.spec th{background:var(--burg);color:#fff;text-align:left;font-weight:500;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding:14px 18px}
+table.spec td{padding:14px 18px;border-bottom:1px solid var(--line);vertical-align:top}
+table.spec td:first-child{font-weight:600;color:var(--burg);white-space:nowrap}
+table.spec tr:last-child td{border-bottom:0}
+.split + .pkg,.reveal.pkg{margin-top:56px}

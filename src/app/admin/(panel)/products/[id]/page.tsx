@@ -4,7 +4,7 @@ import { saveProduct, deleteProduct } from "@/lib/actions";
 import { CATS, Product } from "@/lib/catalog";
 export const dynamic = "force-dynamic";
 
-const ARTS = ["duvet", "cover", "sheet", "pillow", "protector", "towel", "robe", "slippers", "soap", "cap", "lotion", "amenity"];
+const ARTS = ["duvet", "cover", "sheet", "pillow", "protector", "towel", "robe", "blanket", "slippers", "soap", "cap", "lotion", "amenity"];
 
 export default async function Edit({ params }: PageProps<"/admin/products/[id]">) {
   const { id } = await params;

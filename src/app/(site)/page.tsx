@@ -70,7 +70,7 @@ export default async function Home() {
         <div className="eyebrow">Hospitality &amp; Bulk Supply</div>
         <h2>Linen that makes every guest feel at home</h2>
         <p className="lead">We supply hotels, resorts, guest houses, furnished apartments, Airbnb hosts and hospitals with consistent, durable, hotel-grade linen – with custom quotations built around your rooms.</p>
-        <ul className="ticks"><li>White hotel duvets, sheets &amp; pillowcases</li><li>Hotel towels in 500 – 700 GSM</li><li>Bathrobes, slippers &amp; guest amenities</li><li>Reliable, repeat supply &amp; nationwide delivery</li></ul>
+        <ul className="ticks"><li>White hotel duvets, sheets &amp; pillowcases</li><li>Hotel towels in 500 – 700 GSM</li><li>Hospital bedding &amp; linen packages</li><li>Bathrobes, slippers &amp; guest amenities</li><li>Reliable, repeat supply &amp; nationwide delivery</li></ul>
         <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 8 }}>
           <Link href="/hospitality#quote" className="btn gold">Request a Quotation</Link>
           <a href={waLink("Hello, I'd like a hospitality supply quotation.")} className="btn light" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a></div>
