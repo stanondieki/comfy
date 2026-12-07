@@ -32,7 +32,7 @@ export function Header() {
       <div className="hdr-actions">
         <Link href="/hospitality#quote" className="btn primary sm hdr-cta">Request Quote</Link>
         <button className="cart-btn" onClick={() => setOpen(true)} aria-label={`Open cart, ${count} items`}>{I.bag()}{count > 0 && <span>{count}</span>}</button>
-        <button className="burger" onClick={() => setMenu(!menu)} aria-label="Menu" aria-expanded={menu} style={{ zIndex: 70 }}>{menu ? I.close() : I.menu()}</button>
+        <button className="burger" onClick={() => setMenu(!menu)} aria-label="Menu" aria-expanded={menu}>{menu ? I.close() : I.menu()}</button>
       </div>
     </div></header>
   </>);
