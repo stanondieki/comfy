@@ -385,3 +385,4 @@ table.spec tr:last-child td{border-bottom:0}
 }
 @media(max-width:1020px){.nav{padding-top:150px!important}}
 .wa-float{z-index:40}
+@media(max-width:480px){.hdr .brand b{font-size:1.05rem;white-space:nowrap}.hdr .brand{gap:8px}.hdr .brand img{width:42px;height:42px}}

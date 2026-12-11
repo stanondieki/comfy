@@ -24,7 +24,7 @@ export function Header() {
     <header className="hdr"><div className="wrap">
       <Link href="/" className="brand" aria-label="Comfy Covers home">
         <Image src="/brand/logo.png" alt="" width={62} height={62} priority />
-        <span><b>Comfy Covers</b><small>Beddings · Bath Linen · Hospitality</small></span>
+        <span><b>Comfy Covers Limited</b><small>Beddings · Bath Linen · Hospitality</small></span>
       </Link>
       <nav className={`nav ${menu ? "open" : ""}`} aria-label="Main" onClick={() => setMenu(false)}>
         {NAV.map(([h, l]) => <Link key={h} href={h} className={(h === "/" ? path === "/" : path.startsWith(h)) ? "on" : ""}>{l}</Link>)}

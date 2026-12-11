@@ -9,7 +9,7 @@ export function Footer() {
     <footer className="ftr"><div className="wrap">
       <div className="ftr-grid">
         <div>
-          <div className="brand"><Image src="/brand/logo.png" alt="" width={62} height={62} /><span><b>Comfy Covers</b><small style={{ color: "var(--gold-l)" }}>Limited</small></span></div>
+          <div className="brand"><Image src="/brand/logo.png" alt="" width={62} height={62} /><span><b>Comfy Covers Limited</b></span></div>
           <p>Your trusted partner in premium bedding, bath linen and hospitality essentials – serving homes, hotels and institutions across Kenya.</p>
           <div className="soc">
             <a href={SITE.social.instagram} aria-label="Instagram">{I.instagram()}</a>
