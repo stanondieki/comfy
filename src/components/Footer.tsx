@@ -26,7 +26,7 @@ export function Footer() {
         <div><h5>Get in touch</h5><ul>
           <li><a href={`tel:${SITE.phone.replace(/\s/g, "")}`}>{SITE.phone}</a></li>
           <li><a href={waLink()} target="_blank" rel="noopener noreferrer">WhatsApp us</a></li>
-          <li><a href={`mailto:${SITE.email}`}>{SITE.email}</a></li><li>{SITE.address}</li><li>{SITE.hours}</li></ul></div>
+          <li><a href={`mailto:${SITE.email}`}>{SITE.email}</a></li><li><a href={`mailto:${SITE.email2}`}>{SITE.email2}</a></li><li>{SITE.address}</li><li>{SITE.hours}</li></ul></div>
       </div>
       <div className="ftr-bot"><span>© {new Date().getFullYear()} {SITE.name}. All rights reserved.</span><span>M-Pesa · Bank Transfer · Nationwide delivery</span></div>
     </div></footer>

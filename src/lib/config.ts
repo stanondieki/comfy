@@ -3,9 +3,10 @@ export const SITE = {
   name: "Comfy Covers Limited",
   short: "Comfy Covers",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
-  phone: "+254 700 000 000", // TODO
-  wa: "254700000000", // TODO: WhatsApp number, international format, no "+"
-  email: "sales@comfycovers.co.ke", // TODO
+  phone: "+254 717 855 249",
+  wa: "254717855249", // WhatsApp number, international format, no "+"
+  email: "sales@comfycovers.co.ke",
+  email2: "comfycoverslimited@gmail.com",
   address: "Nairobi, Kenya", // TODO
   hours: "Mon – Sat · 8:00 am – 6:00 pm",
   mapQuery: "Nairobi, Kenya", // TODO: exact address for Google Maps

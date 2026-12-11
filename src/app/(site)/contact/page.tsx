@@ -8,7 +8,7 @@ export const metadata: Metadata = { title: "Contact Us", description: "Call, Wha
 export default function Contact() {
   const items = [[I.phone(22), "Call us", <a key="a" href={`tel:${SITE.phone.replace(/\s/g, "")}`}>{SITE.phone}</a>],
     [I.wa(22), "WhatsApp", <a key="b" href={waLink()} target="_blank" rel="noopener noreferrer">Chat with us now</a>],
-    [I.mail(22), "Email", <a key="c" href={`mailto:${SITE.email}`}>{SITE.email}</a>],
+    [I.mail(22), "Email", <span key="c"><a href={`mailto:${SITE.email}`}>{SITE.email}</a><br /><a href={`mailto:${SITE.email2}`}>{SITE.email2}</a></span>],
     [I.pin(22), "Visit", <span key="d">{SITE.address}</span>], [I.clock(22), "Hours", <span key="e">{SITE.hours}</span>]] as const;
   return (<>
     <section className="phero"><div className="wrap"><div className="eyebrow">Contact</div><h1>We&apos;d love to hear from you.</h1>
